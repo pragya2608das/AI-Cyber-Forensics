@@ -1,0 +1,18 @@
+# Node dependencies
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+frontend/.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
